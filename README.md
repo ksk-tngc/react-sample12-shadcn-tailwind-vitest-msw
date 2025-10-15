@@ -36,7 +36,8 @@
 <img width="3617" height="1392" alt="02_home" src="https://github.com/user-attachments/assets/fc168d57-53c6-4589-a68a-3f34607c1817" />
 <img width="3617" height="1392" alt="03_users" src="https://github.com/user-attachments/assets/7c0ceaea-9e54-4bf3-93b9-72d8aad9004d" />
 <img width="3617" height="1392" alt="04_user-modal" src="https://github.com/user-attachments/assets/8250e832-b3a0-46ce-a094-4d481ae3f886" />
-<img width="3617" height="1404" alt="05_settings" src="https://github.com/user-attachments/assets/bb3d81d0-2c5b-4f73-83cd-cf242f8edba1" />
+<img width="3617" height="1392" alt="05_settings" src="https://github.com/user-attachments/assets/eb8b9fb3-d9ab-4e11-9629-e3f51fbf7eca" />
+<img width="3617" height="1404" alt="06_not-found" src="https://github.com/user-attachments/assets/1a8b93b2-8d9e-4840-9871-8c2dddfc3cea" />
 
 ### SP
 
@@ -46,6 +47,7 @@
 <img width="740" alt="04_users" src="https://github.com/user-attachments/assets/82cee95a-a5e3-40d9-941d-44c3ff423152" />
 <img width="740" alt="05_user-modal" src="https://github.com/user-attachments/assets/1a6b81fc-ef32-404c-a59f-8a6701970dd9" />
 <img width="740" alt="06_settings" src="https://github.com/user-attachments/assets/c9f1759b-66c7-41a8-b8b3-ba5aee09feab" />
+<img width="740" height="1404" alt="07_not-found" src="https://github.com/user-attachments/assets/54e90092-b941-4a29-849e-8055f4bb3fa7" />
 
 フォルダ構成
 --------------------------------------
